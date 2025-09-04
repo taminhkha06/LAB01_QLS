@@ -3,7 +3,6 @@ package view;
 
 import javax.swing.*;
 import java.awt.*;
-import java.awt.event.*;
 import javax.swing.JPanel;
 
 public class MainFrame extends JFrame {
@@ -64,7 +63,6 @@ public class MainFrame extends JFrame {
         mainPanel.add(new QuanLyPhieuMuonPanel(), "QL_PHIEUMUON");
         mainPanel.add(new ThongKeSachDangMuonPanel(), "TK_DANGMUON");
         mainPanel.add(new ThongKeDocGiaNhieuPanel(), "TK_DOCGIA");
-        mainPanel.add(new ThongKeSachQuaHanPanel(), "TK_QUAHAN");
 
         add(mainPanel);
 

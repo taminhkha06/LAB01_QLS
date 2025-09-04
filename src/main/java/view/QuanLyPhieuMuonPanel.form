@@ -19,9 +19,9 @@
           <Group type="102" alignment="1" attributes="0">
               <EmptySpace pref="33" max="32767" attributes="0"/>
               <Component id="jPanel1" min="-2" max="-2" attributes="0"/>
-              <EmptySpace type="separate" max="-2" attributes="0"/>
-              <Component id="jPanel2" min="-2" max="-2" attributes="0"/>
               <EmptySpace max="-2" attributes="0"/>
+              <Component id="jPanel2" min="-2" max="-2" attributes="0"/>
+              <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
@@ -34,7 +34,7 @@
                       <Component id="jPanel1" min="-2" max="-2" attributes="0"/>
                   </Group>
                   <Group type="102" alignment="0" attributes="0">
-                      <EmptySpace min="-2" pref="23" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="137" max="-2" attributes="0"/>
                       <Component id="jPanel2" min="-2" max="-2" attributes="0"/>
                   </Group>
               </Group>
@@ -270,7 +270,7 @@
       <SubComponents>
         <Component class="javax.swing.JButton" name="btnTaophieumoi">
           <Properties>
-            <Property name="text" type="java.lang.String" value="t&#x1ea1;o phi&#x1ebf;u m&#x1edb;i"/>
+            <Property name="text" type="java.lang.String" value="T&#x1ea1;o phi&#x1ebf;u m&#x1edb;i"/>
           </Properties>
           <Events>
             <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnTaophieumoiActionPerformed"/>
@@ -278,17 +278,17 @@
         </Component>
         <Component class="javax.swing.JButton" name="btngiahan">
           <Properties>
-            <Property name="text" type="java.lang.String" value="gia h&#x1ea1;n"/>
+            <Property name="text" type="java.lang.String" value="Tr&#x1ea3; s&#xe1;ch"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JButton" name="btnTrasach">
           <Properties>
-            <Property name="text" type="java.lang.String" value="tr&#x1ea3; s&#xe1;ch"/>
+            <Property name="text" type="java.lang.String" value="Gia h&#x1ea1;n"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JButton" name="btnthemsach">
           <Properties>
-            <Property name="text" type="java.lang.String" value="th&#xea;m s&#xe1;ch v&#xe0;o phi&#x1ebf;u"/>
+            <Property name="text" type="java.lang.String" value="Th&#xea;m phi&#x1ebf;u"/>
           </Properties>
         </Component>
       </SubComponents>

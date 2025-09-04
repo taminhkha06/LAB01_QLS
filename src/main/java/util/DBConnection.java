@@ -16,7 +16,7 @@ import java.util.logging.Logger;
 public class DBConnection {
     static String url = "jdbc:sqlserver://localhost:1433;databaseName=QuanLyThuVien;encrypt=false";
     static String user = "sa";
-    static String pass = "sa";
+    static String pass = "120106";
     
     public static Connection getConnection()
     {
